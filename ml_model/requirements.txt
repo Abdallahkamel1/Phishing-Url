@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+tensorflow
+keras
+scikit-learn
+seaborn
+tldextract
+beautifulsoup4
+requests

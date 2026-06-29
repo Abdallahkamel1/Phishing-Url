@@ -4,7 +4,7 @@ from flask import Flask, render_template, request, redirect, url_for, session, j
 import MySQLdb.cursors
 import re
 import mysql.connector
-from predict import predict
+from ml_model.predict import predict
 from flask_table import Table, Col
 
 app = Flask(__name__)
